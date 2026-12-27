@@ -1,5 +1,5 @@
-versao=2.0
+versao=2.0.1
 arquivo=Instalar-VolumeExtra.exe
-sha256=0e966a78f2725c856c5038c48986660fd8bb9db3d57b1f09b34eeb1be568a731
-tamanho=332555
-novidades=Programa novo: painel, ícone perto do relógio e atualização automática.
+sha256=fdef50e0ae44d1bfd95880675a283ee1aaee574b3a99930883c13ac71526049b
+tamanho=332629
+novidades=Botão de procurar atualização no próprio painel.
